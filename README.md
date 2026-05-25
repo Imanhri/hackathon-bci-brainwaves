@@ -1,28 +1,23 @@
-# Hackathon BCI Brainwaves (A Racing Game)
+# Hackathon Project: BCI Brainwave Racer (EEG‑Controlled Racing Game)
 
-## Projektübersicht
+## Project Overview
 
-Ein innovatives BCI-gesteuertes Rennspiel, das im Rahmen des BCI Hackathons entwickelt wurde. Dieses Projekt ermöglicht es Spielern, ein Fahrzeug allein durch ihre Gehirnaktivität (EEG) zu steuern.
+An innovative brain‑computer interface (BCI) racing game developed during the BCI Hackathon. The project enables players to control a vehicle **using only their brain activity** captured through EEG signals.
 
-**BCI Brainwave Racer** verbindet Neurotechnologie mit Gaming. Echtzeit‑EEG‑Signale werden analysiert und in Steuerbefehle für ein Rennspiel umgewandelt.
+**BCI Brainwave Racer** bridges neurotechnology and gaming by processing real‑time EEG data and translating it into in‑game control commands.
 
-### Hauptmerkmale:
-- **Gedankensteuerung:** Beschleunigen oder Lenken durch Konzentration oder mentale Muster.
-- **Echtzeit-Verarbeitung:** Sehr geringe Verzögerung zwischen Gehirnsignal und Aktion.
-- **Cross-Platform:** Kompatibel mit gängigen EEG-Headsets (z.B. OpenBCI, Muse, Emotiv).
-- **Gamifizierte Kalibrierung:** Kurzes Tutorial, das das Modell auf die individuellen Signale des Nutzers anpasst.
+### Key Features
+- **Thought‑based control:** Accelerate or steer through focused attention or specific mental patterns.  
+- **Real‑time processing:** Ultra‑low latency between brain activity and in‑game actions.  
+- **Cross‑platform compatibility:** Works with common EEG headsets such as OpenBCI, Muse, and Emotiv.  
+- **Gamified calibration:** A short tutorial level trains the model on each user’s individual EEG patterns.
+
+---
 
 ## Tech Stack
 
-- **Hardware:** OpenBCI Cyton / Muse S (oder vergleichbares EEG-Headset).
-- **Signalverarbeitung:** Python (MNE-Python, Scikit-learn) oder OpenViBE.
-- **Kommunikation:** LSL (Lab Streaming Layer) zur Datenübertragung.
-- **Spiel-Engine:** Unicorn Suitr Hybrid black
-- **Machine Learning:** CSP (Common Spatial Patterns) & LDA (Linear Discriminant Analysis) zur Klassifizierung der Signale.
-
-## Installation & Setup
-
-1. **Repository klonen:**
-   ```bash
-   git clone [https://github.com/username/bci-brainwave-racer.git](https://github.com/username/bci-brainwave-racer.git)
-   cd bci-brainwave-racer
+- **Hardware:** OpenBCI Cyton / Muse S or similar EEG headsets  
+- **Signal Processing:** Python (MNE‑Python, Scikit‑learn) or OpenViBE  
+- **Communication Layer:** Lab Streaming Layer (LSL) for real‑time data transfer  
+- **Game Engine:** Unicorn Suite Hybrid Black  
+- **Machine Learning:** CSP (Common Spatial Patterns) and LDA (Linear Discriminant Analysis) for EEG signal classification  
